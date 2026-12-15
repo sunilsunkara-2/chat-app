@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Colourful Chat — Internship Task-2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <aside class="sidebar card">
+      <h2>Colourful Chat</h2>
+      <p class="muted">Real‑time chat using Socket.IO</p>
+      <div class="join">
+        <input id="nameInput" placeholder="Your name" maxlength="24" />
+        <button id="joinBtn">Join</button>
+      </div>
+      <div class="users">
+        <h3>Online</h3>
+        <ul id="usersList"></ul>
+      </div>
+    </aside>
+
+    <section class="chat card hidden" id="chatArea" aria-live="polite">
+      <div class="topbar">
+        <div id="youName" class="you">Not joined</div>
+        <div id="status" class="muted">Not connected</div>
+      </div>
+
+      <div id="messages" class="messages"></div>
+
+      <form id="msgForm" class="msgForm">
+        <input id="msgInput" placeholder="Type a message..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
